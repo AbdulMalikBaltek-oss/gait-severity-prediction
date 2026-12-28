@@ -1,0 +1,17 @@
+# Stricter protocol: every person is wholly in training, validation or test, so the
+# score measures how well the model works on people it has never seen.
+split: subject
+folds: 5
+hd_control: clinical      # healthy controls score 13 (normal) on the TFC scale
+oversample: borderline
+arch: resnet50
+pretrained: true
+image_size: 224
+augment: true
+epochs: 20
+batch_size: 32
+lr: 0.001
+momentum: 0.9
+lr_step: 7
+lr_gamma: 0.1
+seed: 42

@@ -1,0 +1,610 @@
+model,repeat,subject,y_true,y_pred
+Median,1,als1,1.0000,0.0000
+Median,1,als8,3.0000,0.0000
+Median,1,control3,0.0000,0.0000
+Median,1,control5,0.0000,0.0000
+Median,1,control9,0.0000,0.0000
+Gait summary + SVR,1,als1,1.0000,16.7374
+Gait summary + SVR,1,als8,3.0000,9.3636
+Gait summary + SVR,1,control3,0.0000,2.6944
+Gait summary + SVR,1,control5,0.0000,1.7198
+Gait summary + SVR,1,control9,0.0000,-2.9063
+Gait summary + RF,1,als1,1.0000,14.7746
+Gait summary + RF,1,als8,3.0000,20.7445
+Gait summary + RF,1,control3,0.0000,5.9681
+Gait summary + RF,1,control5,0.0000,0.5739
+Gait summary + RF,1,control9,0.0000,0.0037
+Gait summary + XT,1,als1,1.0000,18.4098
+Gait summary + XT,1,als8,3.0000,19.1745
+Gait summary + XT,1,control3,0.0000,5.0699
+Gait summary + XT,1,control5,0.0000,0.9583
+Gait summary + XT,1,control9,0.0000,0.0573
+Age only,1,als1,1.0000,15.1087
+Age only,1,als8,3.0000,10.5202
+Age only,1,control3,0.0000,2.9626
+Age only,1,control5,0.0000,9.4405
+Age only,1,control9,0.0000,5.3918
+1D CNN,1,als1,1.0000,11.1787
+1D CNN,1,als8,3.0000,8.7106
+1D CNN,1,control3,0.0000,6.0530
+1D CNN,1,control5,0.0000,4.4401
+1D CNN,1,control9,0.0000,0.7079
+Average of all models,1,als1,1.0000,15.2751
+Average of all models,1,als8,3.0000,14.4983
+Average of all models,1,control3,0.0000,4.9464
+Average of all models,1,control5,0.0000,1.9230
+Average of all models,1,control9,0.0000,-0.5344
+Median,1,als11,7.0000,0.0000
+Median,1,als5,5.5000,0.0000
+Median,1,control10,0.0000,0.0000
+Median,1,control13,0.0000,0.0000
+Median,1,control16,0.0000,0.0000
+Gait summary + SVR,1,als11,7.0000,14.4211
+Gait summary + SVR,1,als5,5.5000,14.7263
+Gait summary + SVR,1,control10,0.0000,-1.8790
+Gait summary + SVR,1,control13,0.0000,4.2624
+Gait summary + SVR,1,control16,0.0000,3.8491
+Gait summary + RF,1,als11,7.0000,12.8794
+Gait summary + RF,1,als5,5.5000,12.0902
+Gait summary + RF,1,control10,0.0000,0.0000
+Gait summary + RF,1,control13,0.0000,0.8236
+Gait summary + RF,1,control16,0.0000,0.9459
+Gait summary + XT,1,als11,7.0000,13.4672
+Gait summary + XT,1,als5,5.5000,16.2961
+Gait summary + XT,1,control10,0.0000,0.0167
+Gait summary + XT,1,control13,0.0000,1.3595
+Gait summary + XT,1,control16,0.0000,2.8790
+Age only,1,als11,7.0000,5.7126
+Age only,1,als5,5.5000,4.6758
+Age only,1,control10,0.0000,5.3670
+Age only,1,control13,0.0000,13.3158
+Age only,1,control16,0.0000,6.0582
+1D CNN,1,als11,7.0000,6.8948
+1D CNN,1,als5,5.5000,8.8485
+1D CNN,1,control10,0.0000,1.0527
+1D CNN,1,control13,0.0000,4.1635
+1D CNN,1,control16,0.0000,4.4530
+Average of all models,1,als11,7.0000,11.9156
+Average of all models,1,als5,5.5000,12.9903
+Average of all models,1,control10,0.0000,-0.2024
+Average of all models,1,control13,0.0000,2.6523
+Average of all models,1,control16,0.0000,3.0318
+Median,1,als10,14.5000,0.0000
+Median,1,als12,12.0000,0.0000
+Median,1,als13,34.0000,0.0000
+Median,1,control11,0.0000,0.0000
+Median,1,control12,0.0000,0.0000
+Median,1,control15,0.0000,0.0000
+Median,1,control8,0.0000,0.0000
+Gait summary + SVR,1,als10,14.5000,2.2802
+Gait summary + SVR,1,als12,12.0000,21.6565
+Gait summary + SVR,1,als13,34.0000,27.7910
+Gait summary + SVR,1,control11,0.0000,0.9856
+Gait summary + SVR,1,control12,0.0000,4.6035
+Gait summary + SVR,1,control15,0.0000,49.1666
+Gait summary + SVR,1,control8,0.0000,-0.0514
+Gait summary + RF,1,als10,14.5000,1.9980
+Gait summary + RF,1,als12,12.0000,42.5317
+Gait summary + RF,1,als13,34.0000,48.3232
+Gait summary + RF,1,control11,0.0000,0.0006
+Gait summary + RF,1,control12,0.0000,2.3216
+Gait summary + RF,1,control15,0.0000,52.1764
+Gait summary + RF,1,control8,0.0000,0.5201
+Gait summary + XT,1,als10,14.5000,2.9177
+Gait summary + XT,1,als12,12.0000,30.2394
+Gait summary + XT,1,als13,34.0000,40.1095
+Gait summary + XT,1,control11,0.0000,0.0795
+Gait summary + XT,1,control12,0.0000,4.7030
+Gait summary + XT,1,control15,0.0000,49.8965
+Gait summary + XT,1,control8,0.0000,0.4826
+Age only,1,als10,14.5000,4.9582
+Age only,1,als12,12.0000,12.5239
+Age only,1,als13,34.0000,13.8995
+Age only,1,control11,0.0000,14.9312
+Age only,1,control12,0.0000,16.6507
+Age only,1,control15,0.0000,-1.9197
+Age only,1,control8,0.0000,-1.2319
+1D CNN,1,als10,14.5000,4.7339
+1D CNN,1,als12,12.0000,15.6677
+1D CNN,1,als13,34.0000,18.0228
+1D CNN,1,control11,0.0000,3.0408
+1D CNN,1,control12,0.0000,5.8044
+1D CNN,1,control15,0.0000,11.8262
+1D CNN,1,control8,0.0000,3.4503
+Average of all models,1,als10,14.5000,2.9825
+Average of all models,1,als12,12.0000,27.5238
+Average of all models,1,als13,34.0000,33.5616
+Average of all models,1,control11,0.0000,1.0266
+Average of all models,1,control12,0.0000,4.3581
+Average of all models,1,control15,0.0000,40.7664
+Average of all models,1,control8,0.0000,1.1004
+Median,1,als2,14.0000,0.0000
+Median,1,als6,17.0000,0.0000
+Median,1,als7,9.0000,0.0000
+Median,1,control2,0.0000,0.0000
+Median,1,control4,0.0000,0.0000
+Median,1,control7,0.0000,0.0000
+Gait summary + SVR,1,als2,14.0000,4.8209
+Gait summary + SVR,1,als6,17.0000,14.6394
+Gait summary + SVR,1,als7,9.0000,8.4428
+Gait summary + SVR,1,control2,0.0000,1.5673
+Gait summary + SVR,1,control4,0.0000,0.5321
+Gait summary + SVR,1,control7,0.0000,0.2290
+Gait summary + RF,1,als2,14.0000,2.7691
+Gait summary + RF,1,als6,17.0000,28.7935
+Gait summary + RF,1,als7,9.0000,29.3190
+Gait summary + RF,1,control2,0.0000,0.2559
+Gait summary + RF,1,control4,0.0000,0.2352
+Gait summary + RF,1,control7,0.0000,0.0460
+Gait summary + XT,1,als2,14.0000,4.4017
+Gait summary + XT,1,als6,17.0000,25.2859
+Gait summary + XT,1,als7,9.0000,27.8858
+Gait summary + XT,1,control2,0.0000,0.2083
+Gait summary + XT,1,control4,0.0000,0.0637
+Gait summary + XT,1,control7,0.0000,0.0110
+Age only,1,als2,14.0000,5.3608
+Age only,1,als6,17.0000,3.4000
+Age only,1,als7,9.0000,5.5569
+Age only,1,control2,0.0000,1.3411
+Age only,1,control4,0.0000,4.2823
+Age only,1,control7,0.0000,1.3411
+1D CNN,1,als2,14.0000,2.9669
+1D CNN,1,als6,17.0000,26.0352
+1D CNN,1,als7,9.0000,32.8275
+1D CNN,1,control2,0.0000,-2.1477
+1D CNN,1,control4,0.0000,0.2848
+1D CNN,1,control7,0.0000,0.0609
+Average of all models,1,als2,14.0000,3.7397
+Average of all models,1,als6,17.0000,23.6885
+Average of all models,1,als7,9.0000,24.6188
+Average of all models,1,control2,0.0000,-0.0290
+Average of all models,1,control4,0.0000,0.2790
+Average of all models,1,control7,0.0000,0.0867
+Median,1,als3,13.0000,0.0000
+Median,1,als4,54.0000,0.0000
+Median,1,als9,54.0000,0.0000
+Median,1,control1,0.0000,0.0000
+Median,1,control14,0.0000,0.0000
+Median,1,control6,0.0000,0.0000
+Gait summary + SVR,1,als3,13.0000,10.5969
+Gait summary + SVR,1,als4,54.0000,12.7431
+Gait summary + SVR,1,als9,54.0000,4.7489
+Gait summary + SVR,1,control1,0.0000,0.5264
+Gait summary + SVR,1,control14,0.0000,1.1444
+Gait summary + SVR,1,control6,0.0000,3.7629
+Gait summary + RF,1,als3,13.0000,13.5616
+Gait summary + RF,1,als4,54.0000,15.5185
+Gait summary + RF,1,als9,54.0000,2.1848
+Gait summary + RF,1,control1,0.0000,2.3870
+Gait summary + RF,1,control14,0.0000,0.0461
+Gait summary + RF,1,control6,0.0000,9.5434
+Gait summary + XT,1,als3,13.0000,11.6225
+Gait summary + XT,1,als4,54.0000,15.5471
+Gait summary + XT,1,als9,54.0000,3.4292
+Gait summary + XT,1,control1,0.0000,2.6510
+Gait summary + XT,1,control14,0.0000,0.1513
+Gait summary + XT,1,control6,0.0000,5.8104
+Age only,1,als3,13.0000,8.6923
+Age only,1,als4,54.0000,8.6923
+Age only,1,als9,54.0000,5.8410
+Age only,1,control1,0.0000,6.8389
+Age only,1,control14,0.0000,1.5640
+Age only,1,control6,0.0000,2.9896
+1D CNN,1,als3,13.0000,5.5900
+1D CNN,1,als4,54.0000,11.1483
+1D CNN,1,als9,54.0000,4.4975
+1D CNN,1,control1,0.0000,3.6498
+1D CNN,1,control14,0.0000,2.5460
+1D CNN,1,control6,0.0000,2.6720
+Average of all models,1,als3,13.0000,10.3427
+Average of all models,1,als4,54.0000,13.7393
+Average of all models,1,als9,54.0000,3.7151
+Average of all models,1,control1,0.0000,2.3035
+Average of all models,1,control14,0.0000,0.9719
+Average of all models,1,control6,0.0000,5.4472
+Median,2,als1,1.0000,0.0000
+Median,2,als8,3.0000,0.0000
+Median,2,control16,0.0000,0.0000
+Median,2,control5,0.0000,0.0000
+Median,2,control9,0.0000,0.0000
+Gait summary + SVR,2,als1,1.0000,16.3754
+Gait summary + SVR,2,als8,3.0000,10.2137
+Gait summary + SVR,2,control16,0.0000,4.4268
+Gait summary + SVR,2,control5,0.0000,1.7640
+Gait summary + SVR,2,control9,0.0000,-2.0048
+Gait summary + RF,2,als1,1.0000,15.0675
+Gait summary + RF,2,als8,3.0000,20.1614
+Gait summary + RF,2,control16,0.0000,2.4682
+Gait summary + RF,2,control5,0.0000,0.3896
+Gait summary + RF,2,control9,0.0000,0.0155
+Gait summary + XT,2,als1,1.0000,18.2582
+Gait summary + XT,2,als8,3.0000,19.8572
+Gait summary + XT,2,control16,0.0000,4.9655
+Gait summary + XT,2,control5,0.0000,1.4013
+Gait summary + XT,2,control9,0.0000,0.1066
+Age only,2,als1,1.0000,15.1031
+Age only,2,als8,3.0000,10.4797
+Age only,2,control16,0.0000,7.4880
+Age only,2,control5,0.0000,9.3918
+Age only,2,control9,0.0000,5.3123
+1D CNN,2,als1,1.0000,12.1746
+1D CNN,2,als8,3.0000,5.8132
+1D CNN,2,control16,0.0000,2.1584
+1D CNN,2,control5,0.0000,0.4879
+1D CNN,2,control9,0.0000,-2.0073
+Average of all models,2,als1,1.0000,15.4689
+Average of all models,2,als8,3.0000,14.0114
+Average of all models,2,control16,0.0000,3.5047
+Average of all models,2,control5,0.0000,1.0107
+Average of all models,2,control9,0.0000,-0.9725
+Median,2,als11,7.0000,0.0000
+Median,2,als5,5.5000,0.0000
+Median,2,control10,0.0000,0.0000
+Median,2,control13,0.0000,0.0000
+Median,2,control14,0.0000,0.0000
+Gait summary + SVR,2,als11,7.0000,12.3499
+Gait summary + SVR,2,als5,5.5000,14.4590
+Gait summary + SVR,2,control10,0.0000,-1.4365
+Gait summary + SVR,2,control13,0.0000,3.3962
+Gait summary + SVR,2,control14,0.0000,5.5048
+Gait summary + RF,2,als11,7.0000,13.0581
+Gait summary + RF,2,als5,5.5000,11.0156
+Gait summary + RF,2,control10,0.0000,0.0282
+Gait summary + RF,2,control13,0.0000,1.0358
+Gait summary + RF,2,control14,0.0000,1.2335
+Gait summary + XT,2,als11,7.0000,15.5951
+Gait summary + XT,2,als5,5.5000,17.1099
+Gait summary + XT,2,control10,0.0000,0.0380
+Gait summary + XT,2,control13,0.0000,2.8196
+Gait summary + XT,2,control14,0.0000,3.6078
+Age only,2,als11,7.0000,6.3333
+Age only,2,als5,5.5000,5.4038
+Age only,2,control10,0.0000,6.0234
+Age only,2,control13,0.0000,13.1497
+Age only,2,control14,0.0000,0.4463
+1D CNN,2,als11,7.0000,4.5772
+1D CNN,2,als5,5.5000,8.9383
+1D CNN,2,control10,0.0000,-1.6441
+1D CNN,2,control13,0.0000,-0.1542
+1D CNN,2,control14,0.0000,0.9990
+Average of all models,2,als11,7.0000,11.3951
+Average of all models,2,als5,5.5000,12.8807
+Average of all models,2,control10,0.0000,-0.7536
+Average of all models,2,control13,0.0000,1.7744
+Average of all models,2,control14,0.0000,2.8363
+Median,2,als12,12.0000,0.0000
+Median,2,als13,34.0000,0.0000
+Median,2,als2,14.0000,0.0000
+Median,2,control1,0.0000,0.0000
+Median,2,control12,0.0000,0.0000
+Median,2,control15,0.0000,0.0000
+Median,2,control4,0.0000,0.0000
+Gait summary + SVR,2,als12,12.0000,21.6133
+Gait summary + SVR,2,als13,34.0000,29.2688
+Gait summary + SVR,2,als2,14.0000,2.0427
+Gait summary + SVR,2,control1,0.0000,1.8652
+Gait summary + SVR,2,control12,0.0000,4.9081
+Gait summary + SVR,2,control15,0.0000,51.0302
+Gait summary + SVR,2,control4,0.0000,0.1370
+Gait summary + RF,2,als12,12.0000,44.4751
+Gait summary + RF,2,als13,34.0000,49.1815
+Gait summary + RF,2,als2,14.0000,2.7571
+Gait summary + RF,2,control1,0.0000,0.1367
+Gait summary + RF,2,control12,0.0000,1.3834
+Gait summary + RF,2,control15,0.0000,52.2405
+Gait summary + RF,2,control4,0.0000,0.0948
+Gait summary + XT,2,als12,12.0000,30.6926
+Gait summary + XT,2,als13,34.0000,41.6235
+Gait summary + XT,2,als2,14.0000,4.3159
+Gait summary + XT,2,control1,0.0000,1.1236
+Gait summary + XT,2,control12,0.0000,4.3066
+Gait summary + XT,2,control15,0.0000,50.4395
+Gait summary + XT,2,control4,0.0000,0.0286
+Age only,2,als12,12.0000,11.1094
+Age only,2,als13,34.0000,12.1913
+Age only,2,als2,14.0000,11.3799
+Age only,2,control1,0.0000,9.7570
+Age only,2,control12,0.0000,14.3552
+Age only,2,control15,0.0000,-0.2510
+Age only,2,control4,0.0000,8.4045
+1D CNN,2,als12,12.0000,12.9523
+1D CNN,2,als13,34.0000,15.0783
+1D CNN,2,als2,14.0000,3.7680
+1D CNN,2,control1,0.0000,3.4301
+1D CNN,2,control12,0.0000,3.3512
+1D CNN,2,control15,0.0000,12.6120
+1D CNN,2,control4,0.0000,1.4887
+Average of all models,2,als12,12.0000,27.4333
+Average of all models,2,als13,34.0000,33.7880
+Average of all models,2,als2,14.0000,3.2209
+Average of all models,2,control1,0.0000,1.6389
+Average of all models,2,control12,0.0000,3.4873
+Average of all models,2,control15,0.0000,41.5805
+Average of all models,2,control4,0.0000,0.4373
+Median,2,als10,14.5000,0.0000
+Median,2,als6,17.0000,0.0000
+Median,2,als7,9.0000,0.0000
+Median,2,control2,0.0000,0.0000
+Median,2,control6,0.0000,0.0000
+Median,2,control8,0.0000,0.0000
+Gait summary + SVR,2,als10,14.5000,10.4564
+Gait summary + SVR,2,als6,17.0000,13.0488
+Gait summary + SVR,2,als7,9.0000,8.1619
+Gait summary + SVR,2,control2,0.0000,0.2697
+Gait summary + SVR,2,control6,0.0000,0.4368
+Gait summary + SVR,2,control8,0.0000,0.5469
+Gait summary + RF,2,als10,14.5000,6.7772
+Gait summary + RF,2,als6,17.0000,28.0450
+Gait summary + RF,2,als7,9.0000,28.9446
+Gait summary + RF,2,control2,0.0000,0.6242
+Gait summary + RF,2,control6,0.0000,2.0403
+Gait summary + RF,2,control8,0.0000,0.0242
+Gait summary + XT,2,als10,14.5000,7.5010
+Gait summary + XT,2,als6,17.0000,25.2718
+Gait summary + XT,2,als7,9.0000,26.9067
+Gait summary + XT,2,control2,0.0000,0.3587
+Gait summary + XT,2,control6,0.0000,2.0608
+Gait summary + XT,2,control8,0.0000,0.3651
+Age only,2,als10,14.5000,2.3309
+Age only,2,als6,17.0000,2.8188
+Age only,2,als7,9.0000,6.3963
+Age only,2,control2,0.0000,-0.5962
+Age only,2,control6,0.0000,0.7048
+Age only,2,control8,0.0000,-0.5962
+1D CNN,2,als10,14.5000,2.3701
+1D CNN,2,als6,17.0000,14.8685
+1D CNN,2,als7,9.0000,29.8923
+1D CNN,2,control2,0.0000,-0.4839
+1D CNN,2,control6,0.0000,-1.4933
+1D CNN,2,control8,0.0000,0.6465
+Average of all models,2,als10,14.5000,6.7762
+Average of all models,2,als6,17.0000,20.3085
+Average of all models,2,als7,9.0000,23.4764
+Average of all models,2,control2,0.0000,0.1922
+Average of all models,2,control6,0.0000,0.7611
+Average of all models,2,control8,0.0000,0.3957
+Median,2,als3,13.0000,0.0000
+Median,2,als4,54.0000,0.0000
+Median,2,als9,54.0000,0.0000
+Median,2,control11,0.0000,0.0000
+Median,2,control3,0.0000,0.0000
+Median,2,control7,0.0000,0.0000
+Gait summary + SVR,2,als3,13.0000,10.7519
+Gait summary + SVR,2,als4,54.0000,12.4518
+Gait summary + SVR,2,als9,54.0000,4.5827
+Gait summary + SVR,2,control11,0.0000,2.4747
+Gait summary + SVR,2,control3,0.0000,2.5639
+Gait summary + SVR,2,control7,0.0000,-0.0939
+Gait summary + RF,2,als3,13.0000,8.7047
+Gait summary + RF,2,als4,54.0000,14.9443
+Gait summary + RF,2,als9,54.0000,3.5463
+Gait summary + RF,2,control11,0.0000,0.5022
+Gait summary + RF,2,control3,0.0000,2.5718
+Gait summary + RF,2,control7,0.0000,0.0194
+Gait summary + XT,2,als3,13.0000,9.8038
+Gait summary + XT,2,als4,54.0000,15.4819
+Gait summary + XT,2,als9,54.0000,3.5095
+Gait summary + XT,2,control11,0.0000,2.0001
+Gait summary + XT,2,control3,0.0000,3.1716
+Gait summary + XT,2,control7,0.0000,0.0094
+Age only,2,als3,13.0000,9.7943
+Age only,2,als4,54.0000,9.7943
+Age only,2,als9,54.0000,6.2739
+Age only,2,control11,0.0000,9.6182
+Age only,2,control3,0.0000,1.5214
+Age only,2,control7,0.0000,1.3454
+1D CNN,2,als3,13.0000,3.9699
+1D CNN,2,als4,54.0000,10.4162
+1D CNN,2,als9,54.0000,2.2703
+1D CNN,2,control11,0.0000,1.5010
+1D CNN,2,control3,0.0000,2.5861
+1D CNN,2,control7,0.0000,0.7324
+Average of all models,2,als3,13.0000,8.3076
+Average of all models,2,als4,54.0000,13.3236
+Average of all models,2,als9,54.0000,3.4772
+Average of all models,2,control11,0.0000,1.6195
+Average of all models,2,control3,0.0000,2.7233
+Average of all models,2,control7,0.0000,0.1668
+Median,3,als1,1.0000,0.0000
+Median,3,als8,3.0000,0.0000
+Median,3,control10,0.0000,0.0000
+Median,3,control3,0.0000,0.0000
+Median,3,control5,0.0000,0.0000
+Gait summary + SVR,3,als1,1.0000,16.9130
+Gait summary + SVR,3,als8,3.0000,10.4082
+Gait summary + SVR,3,control10,0.0000,-2.3918
+Gait summary + SVR,3,control3,0.0000,2.5117
+Gait summary + SVR,3,control5,0.0000,2.1167
+Gait summary + RF,3,als1,1.0000,15.7083
+Gait summary + RF,3,als8,3.0000,21.9633
+Gait summary + RF,3,control10,0.0000,0.0002
+Gait summary + RF,3,control3,0.0000,5.7961
+Gait summary + RF,3,control5,0.0000,0.6415
+Gait summary + XT,3,als1,1.0000,18.0487
+Gait summary + XT,3,als8,3.0000,20.2968
+Gait summary + XT,3,control10,0.0000,0.0130
+Gait summary + XT,3,control3,0.0000,5.1526
+Gait summary + XT,3,control5,0.0000,0.9506
+Age only,3,als1,1.0000,13.7030
+Age only,3,als8,3.0000,9.7677
+Age only,3,control10,0.0000,6.7584
+Age only,3,control3,0.0000,3.2862
+Age only,3,control5,0.0000,8.8418
+1D CNN,3,als1,1.0000,11.8976
+1D CNN,3,als8,3.0000,7.1450
+1D CNN,3,control10,0.0000,-1.8014
+1D CNN,3,control3,0.0000,7.5211
+1D CNN,3,control5,0.0000,3.0737
+Average of all models,3,als1,1.0000,15.6419
+Average of all models,3,als8,3.0000,14.9533
+Average of all models,3,control10,0.0000,-1.0450
+Average of all models,3,control3,0.0000,5.2453
+Average of all models,3,control5,0.0000,1.6956
+Median,3,als11,7.0000,0.0000
+Median,3,als5,5.5000,0.0000
+Median,3,control14,0.0000,0.0000
+Median,3,control16,0.0000,0.0000
+Median,3,control9,0.0000,0.0000
+Gait summary + SVR,3,als11,7.0000,13.8319
+Gait summary + SVR,3,als5,5.5000,14.3543
+Gait summary + SVR,3,control14,0.0000,4.5050
+Gait summary + SVR,3,control16,0.0000,1.9599
+Gait summary + SVR,3,control9,0.0000,-1.2245
+Gait summary + RF,3,als11,7.0000,13.7133
+Gait summary + RF,3,als5,5.5000,12.7396
+Gait summary + RF,3,control14,0.0000,0.6058
+Gait summary + RF,3,control16,0.0000,0.9149
+Gait summary + RF,3,control9,0.0000,0.0275
+Gait summary + XT,3,als11,7.0000,14.7801
+Gait summary + XT,3,als5,5.5000,16.8422
+Gait summary + XT,3,control14,0.0000,2.6398
+Gait summary + XT,3,control16,0.0000,2.6926
+Gait summary + XT,3,control9,0.0000,0.0822
+Age only,3,als11,7.0000,5.1759
+Age only,3,als5,5.5000,4.4455
+Age only,3,control14,0.0000,0.5498
+Age only,3,control16,0.0000,5.4194
+Age only,3,control9,0.0000,3.4715
+1D CNN,3,als11,7.0000,7.8666
+1D CNN,3,als5,5.5000,11.2953
+1D CNN,3,control14,0.0000,3.1210
+1D CNN,3,control16,0.0000,4.3514
+1D CNN,3,control9,0.0000,0.8861
+Average of all models,3,als11,7.0000,12.5480
+Average of all models,3,als5,5.5000,13.8078
+Average of all models,3,control14,0.0000,2.7179
+Average of all models,3,control16,0.0000,2.4797
+Average of all models,3,control9,0.0000,-0.0572
+Median,3,als10,14.5000,0.0000
+Median,3,als12,12.0000,0.0000
+Median,3,als13,34.0000,0.0000
+Median,3,control12,0.0000,0.0000
+Median,3,control15,0.0000,0.0000
+Median,3,control4,0.0000,0.0000
+Median,3,control7,0.0000,0.0000
+Gait summary + SVR,3,als10,14.5000,1.4079
+Gait summary + SVR,3,als12,12.0000,21.1698
+Gait summary + SVR,3,als13,34.0000,28.6877
+Gait summary + SVR,3,control12,0.0000,4.9333
+Gait summary + SVR,3,control15,0.0000,50.4493
+Gait summary + SVR,3,control4,0.0000,0.7284
+Gait summary + SVR,3,control7,0.0000,0.7900
+Gait summary + RF,3,als10,14.5000,2.1611
+Gait summary + RF,3,als12,12.0000,42.8065
+Gait summary + RF,3,als13,34.0000,48.8205
+Gait summary + RF,3,control12,0.0000,2.1599
+Gait summary + RF,3,control15,0.0000,52.0400
+Gait summary + RF,3,control4,0.0000,2.9578
+Gait summary + RF,3,control7,0.0000,1.2295
+Gait summary + XT,3,als10,14.5000,2.9657
+Gait summary + XT,3,als12,12.0000,29.5063
+Gait summary + XT,3,als13,34.0000,39.7621
+Gait summary + XT,3,control12,0.0000,4.8022
+Gait summary + XT,3,control15,0.0000,51.3273
+Gait summary + XT,3,control4,0.0000,0.5824
+Gait summary + XT,3,control7,0.0000,0.5376
+Age only,3,als10,14.5000,4.7005
+Age only,3,als12,12.0000,10.0013
+Age only,3,als13,34.0000,10.9651
+Age only,3,control12,0.0000,12.8927
+Age only,3,control15,0.0000,-0.1185
+Age only,3,control4,0.0000,7.5918
+Age only,3,control7,0.0000,0.3634
+1D CNN,3,als10,14.5000,3.8376
+1D CNN,3,als12,12.0000,11.9387
+1D CNN,3,als13,34.0000,13.0202
+1D CNN,3,control12,0.0000,4.2369
+1D CNN,3,control15,0.0000,12.9670
+1D CNN,3,control4,0.0000,2.2700
+1D CNN,3,control7,0.0000,2.7069
+Average of all models,3,als10,14.5000,2.5931
+Average of all models,3,als12,12.0000,26.3554
+Average of all models,3,als13,34.0000,32.5726
+Average of all models,3,control12,0.0000,4.0331
+Average of all models,3,control15,0.0000,41.6959
+Average of all models,3,control4,0.0000,1.6347
+Average of all models,3,control7,0.0000,1.3160
+Median,3,als2,14.0000,0.0000
+Median,3,als6,17.0000,0.0000
+Median,3,als7,9.0000,0.0000
+Median,3,control2,0.0000,0.0000
+Median,3,control6,0.0000,0.0000
+Median,3,control8,0.0000,0.0000
+Gait summary + SVR,3,als2,14.0000,4.8513
+Gait summary + SVR,3,als6,17.0000,14.8880
+Gait summary + SVR,3,als7,9.0000,8.4707
+Gait summary + SVR,3,control2,0.0000,1.6538
+Gait summary + SVR,3,control6,0.0000,0.1415
+Gait summary + SVR,3,control8,0.0000,0.2411
+Gait summary + RF,3,als2,14.0000,2.4380
+Gait summary + RF,3,als6,17.0000,28.5493
+Gait summary + RF,3,als7,9.0000,29.1226
+Gait summary + RF,3,control2,0.0000,0.1929
+Gait summary + RF,3,control6,0.0000,0.3228
+Gait summary + RF,3,control8,0.0000,0.0158
+Gait summary + XT,3,als2,14.0000,4.5776
+Gait summary + XT,3,als6,17.0000,25.4352
+Gait summary + XT,3,als7,9.0000,27.2571
+Gait summary + XT,3,control2,0.0000,0.1424
+Gait summary + XT,3,control6,0.0000,0.1542
+Gait summary + XT,3,control8,0.0000,0.1412
+Age only,3,als2,14.0000,7.0622
+Age only,3,als6,17.0000,3.8605
+Age only,3,als7,9.0000,7.3823
+Age only,3,control2,0.0000,0.4987
+Age only,3,control6,0.0000,1.7794
+Age only,3,control8,0.0000,0.4987
+1D CNN,3,als2,14.0000,4.0812
+1D CNN,3,als6,17.0000,26.2744
+1D CNN,3,als7,9.0000,29.3112
+1D CNN,3,control2,0.0000,-0.5767
+1D CNN,3,control6,0.0000,-0.6076
+1D CNN,3,control8,0.0000,0.9061
+Average of all models,3,als2,14.0000,3.9870
+Average of all models,3,als6,17.0000,23.7867
+Average of all models,3,als7,9.0000,23.5404
+Average of all models,3,control2,0.0000,0.3531
+Average of all models,3,control6,0.0000,0.0027
+Average of all models,3,control8,0.0000,0.3260
+Median,3,als3,13.0000,0.0000
+Median,3,als4,54.0000,0.0000
+Median,3,als9,54.0000,0.0000
+Median,3,control1,0.0000,0.0000
+Median,3,control11,0.0000,0.0000
+Median,3,control13,0.0000,0.0000
+Gait summary + SVR,3,als3,13.0000,10.8426
+Gait summary + SVR,3,als4,54.0000,12.8100
+Gait summary + SVR,3,als9,54.0000,4.3537
+Gait summary + SVR,3,control1,0.0000,1.3725
+Gait summary + SVR,3,control11,0.0000,2.2636
+Gait summary + SVR,3,control13,0.0000,1.2721
+Gait summary + RF,3,als3,13.0000,7.9492
+Gait summary + RF,3,als4,54.0000,15.2778
+Gait summary + RF,3,als9,54.0000,2.2875
+Gait summary + RF,3,control1,0.0000,1.9128
+Gait summary + RF,3,control11,0.0000,1.4389
+Gait summary + RF,3,control13,0.0000,0.4142
+Gait summary + XT,3,als3,13.0000,9.7729
+Gait summary + XT,3,als4,54.0000,15.6264
+Gait summary + XT,3,als9,54.0000,3.6321
+Gait summary + XT,3,control1,0.0000,3.1164
+Gait summary + XT,3,control11,0.0000,2.2869
+Gait summary + XT,3,control13,0.0000,0.8076
+Age only,3,als3,13.0000,12.7463
+Age only,3,als4,54.0000,12.7463
+Age only,3,als9,54.0000,7.7339
+Age only,3,control1,0.0000,9.4882
+Age only,3,control11,0.0000,12.4957
+Age only,3,control13,0.0000,10.4907
+1D CNN,3,als3,13.0000,5.8741
+1D CNN,3,als4,54.0000,12.2701
+1D CNN,3,als9,54.0000,4.3804
+1D CNN,3,control1,0.0000,3.8729
+1D CNN,3,control11,0.0000,3.1526
+1D CNN,3,control13,0.0000,1.3090
+Average of all models,3,als3,13.0000,8.6097
+Average of all models,3,als4,54.0000,13.9961
+Average of all models,3,als9,54.0000,3.6634
+Average of all models,3,control1,0.0000,2.5686
+Average of all models,3,control11,0.0000,2.2855
+Average of all models,3,control13,0.0000,0.9507
